@@ -1,0 +1,11 @@
+name: Wake-up Workflow
+on: workflow_dispatch
+jobs:
+  checktime:
+    runs-on: macos-14
+    steps:
+      - name: Check time
+        run: echo "Checking time on this device"
+      - name: Wake-up alarm
+        run: echo "Wake up call!"
+      
